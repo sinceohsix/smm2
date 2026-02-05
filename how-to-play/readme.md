@@ -7,14 +7,14 @@ You have **three** options when it comes to playing these levels. Only modded co
 
 ---
 
-**Select an option from below.**
+### Choose an option from below
 
-[My Switch is modded with Nintendo services disabled](./modded-offline.md) 
-*(Recommended)*
+[My modded Switch cannot go online](./modded-offline.md)  
+**(Recommended)**
 
-[My Switch is modded and **can** access Nintendo services](./modded-online.md)
+[My modded Switch can access Nintendo services **safely**](./modded-online.md)
 
-[My Switch is not modded :(](./unmodded.md)
+[My Switch is not modded](./unmodded.md)
 
 ---
 
