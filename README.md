@@ -1,8 +1,8 @@
-# smm2
-A collection of levels I’ve made for Super Mario Maker 2. You can download and play these levels from the [releases]() page. If you want to play the levels but don't have a modded Switch, level IDs are available as well!
+# SMM2 Levels
+A collection of levels I’ve made for Super Mario Maker 2. All of these levels are made with specific mods in mind. This repository has everything you need to play these levels exactly how they are meant to be. :)
 
 ### How to Play  
-You can play these levels using the IDs below on an unmodded Switch! For modded consoles, view [this page](./how-to-play.md) for more information.
+For information on how to play these levels on both modded or unmodded Nintendo Switch consoles, please read [this page](./how-to-play). It's an easy setup!
 
 <div align=center>
 
@@ -15,7 +15,7 @@ You can play these levels using the IDs below on an unmodded Switch! For modded 
 
 ID: XXX-XXX-XXX
 
-**Recommended Mods:**  
+**Made with...**  
 [75% Zoom](./camera-zoom-patch) • [Crystal Caves Theme](https://gamebanana.com/mods/577541)
 
 ---
