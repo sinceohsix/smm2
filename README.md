@@ -22,3 +22,10 @@ ID: XXX-XXX-XXX
 
 ### Trick Tower
 <img src="assets/styles/nsmbu.png" height=30>
+
+ID: XXX-XXX-XXX
+
+**Made with...**  
+[200% Zoom](./camera-zoom-patch) • [11 Custom NSMBU Themes](https://gamebanana.com/mods/536728)
+
+</div>
