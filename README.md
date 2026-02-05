@@ -2,7 +2,7 @@
 A collection of levels I’ve made for Super Mario Maker 2. All of these levels are made with specific mods in mind. This repository has everything you need to play these levels exactly how they are meant to be. :)
 
 ### How to Play  
-For information on how to play these levels on both modded or unmodded Nintendo Switch consoles, please read [this page](./how-to-play). It's an easy setup!
+For information on how to play these levels on both modded or unmodded Nintendo Switch consoles, please go to [this page](./how-to-play). It's an easy setup!
 
 <div align=center>
 
