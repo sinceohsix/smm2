@@ -1,6 +1,6 @@
 <div align=center>
 
-### How to Play
+## How to Play
 
 You have **three** options when it comes to playing these levels. Only modded consoles can play with custom themes and game patches.
 
@@ -9,7 +9,7 @@ You have **three** options when it comes to playing these levels. Only modded co
 
 **Select an option from below.**
 
-[My Switch is modded and can't access Nintendo services](./modded-offline.md) 
+[My Switch is modded with Nintendo services disabled](./modded-offline.md) 
 *(Recommended)*
 
 [My Switch is modded and **can** access Nintendo services](./modded-online.md)
