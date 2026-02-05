@@ -1,5 +1,5 @@
 ### From Course Bot (with mods)
-Modded consoles that either can't access Nintendo services or are disables from accessing Nintendo services can play from Course Bot.
+Modded consoles that either can't access Nintendo services or have access to Nintendo services disabled can play from Course Bot.
 
 1. Download the `full.zip` file from the [releases]() page.
 2. Extract the downloaded file contents to the root of your microSD Card.
