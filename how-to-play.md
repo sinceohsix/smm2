@@ -1,6 +1,6 @@
 # How to Play These Levels
 
-You have **three** options when it comes to playing these levels. 
+You have **three** options when it comes to playing these levels. Only modded consoles can play with custom themes and game patches.
 
 ## For modded consoles:
 
