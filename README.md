@@ -12,7 +12,7 @@ A collection of levels I’ve made for Super Mario Maker 2. You can download and
 ID: XXX-XXX-XXX
 
 **Recommended Mods:**  
-[75% Zoom]() • [Crystal Caves Theme](https://gamebanana.com/mods/577541)
+[75% Zoom](./camera-zoom-patch) • [Crystal Caves Theme](https://gamebanana.com/mods/577541)
 
 ---
 ## Trick Tower
