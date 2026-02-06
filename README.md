@@ -21,7 +21,7 @@ Course ID: `HGK-1F5-HCG`
 ---
 
 ### Trick Tower
-<img src="assets/styles/nsmbu.png" height=30>
+<img src="assets/styles/nsmbudx.png" height=30>
 
 ID: XXX-XXX-XXX
 
