@@ -11,7 +11,7 @@ For information on how to play these levels on both modded or unmodded Nintendo 
 ### Cozy Caverns
 <img src="assets/styles/nsmbu.png" height=30> <img src="assets/themes/crystal.png" height=30>
 
-<img src="assets/previews/cozy-caverns.JPG" width=500>
+<img src="assets/previews/cozy-caverns.jpg" width=500>
 
 Course ID: `HGK-1F5-HCG`
 
@@ -21,11 +21,49 @@ Course ID: `HGK-1F5-HCG`
 ---
 
 ### Trick Tower
-<img src="assets/styles/nsmbudx.png" height=30>
+<img src="assets/styles/nsmbudx.png" height=30> <img src="assets/themes/tower.png" height=30>
+
+<img src="assets/previews/trick-tower.jpg" width=500>
 
 ID: XXX-XXX-XXX
 
 **Made with...**  
 [200% Zoom](./camera-zoom-patch) • [11 Custom NSMBU Themes](https://gamebanana.com/mods/536728)
+
+---
+
+### Shaded Sands
+<img src="assets/styles/nsmbu.png" height=30> <img src="assets/themes/desert.png" height=30>
+
+<img src="assets/previews/shadowy-sands.jpg" width=500>
+
+ID: XXX-XXX-XXX
+
+**Made with...**  
+[125% Zoom](./camera-zoom-patch) • [11 Custom NSMBU Themes](https://gamebanana.com/mods/536728)
+
+---
+
+### Ice Water Castle
+<img src="assets/styles/nsmbudx.png" height=30> <img src="assets/themes/snow_castle.png" height=30>
+
+<img src="assets/previews/ice-water-castle.jpg" width=500>
+
+ID: XXX-XXX-XXX
+
+**Made with...**  
+[150% Zoom](./camera-zoom-patch) • [11 Custom NSMBU Themes](https://gamebanana.com/mods/536728) • [Water In All Themes](./water_lava-in-all-themes)
+
+---
+
+### Dead Muncher Desert
+<img src="assets/styles/nsmbds.png" height=30> <img src="assets/themes/desert.png" height=30>
+
+<img src="assets/previews/dead-muncher-desert.jpg" width=500>
+
+ID: XXX-XXX-XXX
+
+**Made with...**  
+[75% Zoom](./camera-zoom-patch) • [New Super Mario Bros. DS Style](https://gamebanana.com/mods/682310)
 
 </div>
