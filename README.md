@@ -16,7 +16,7 @@ For information on how to play these levels on both modded or unmodded Nintendo 
 Course ID: `HGK-1F5-HCG`
 
 **Made with...**  
-[75% Zoom](./camera-zoom-patch) • [Crystal Caves Theme](https://gamebanana.com/mods/577541)
+[75% Zoom](./Mods%20and%20Patches/Camera%20Zoom%20Patch) • [Crystal Caves Theme](https://gamebanana.com/mods/577541)
 
 ---
 
@@ -28,7 +28,7 @@ Course ID: `HGK-1F5-HCG`
 ID: XXX-XXX-XXX
 
 **Made with...**  
-[200% Zoom](./camera-zoom-patch) • [11 Custom NSMBU Themes](https://gamebanana.com/mods/536728)
+[200% Zoom](./Mods%20and%20Patches/Camera%20Zoom%20Patch) • [11 Custom NSMBU Themes](https://gamebanana.com/mods/536728)
 
 ---
 
@@ -40,7 +40,7 @@ ID: XXX-XXX-XXX
 ID: XXX-XXX-XXX
 
 **Made with...**  
-[125% Zoom](./camera-zoom-patch) • [11 Custom NSMBU Themes](https://gamebanana.com/mods/536728)
+[125% Zoom](./Mods%20and%20Patches/Camera%20Zoom%20Patch) • [11 Custom NSMBU Themes](https://gamebanana.com/mods/536728)
 
 ---
 
@@ -52,7 +52,7 @@ ID: XXX-XXX-XXX
 ID: XXX-XXX-XXX
 
 **Made with...**  
-[150% Zoom](./camera-zoom-patch) • [11 Custom NSMBU Themes](https://gamebanana.com/mods/536728) • [Water In All Themes](./water_lava-in-all-themes)
+[150% Zoom](./Mods%20and%20Patches/Camera%20Zoom%20Patch) • [11 Custom NSMBU Themes](https://gamebanana.com/mods/536728) • [Water In All Themes](.Mods%20and%20Patches/Water%20or%20Lava%20in%20all%20themes)
 
 ---
 
@@ -64,6 +64,6 @@ ID: XXX-XXX-XXX
 ID: XXX-XXX-XXX
 
 **Made with...**  
-[75% Zoom](./camera-zoom-patch) • [New Super Mario Bros. DS Style](https://gamebanana.com/mods/682310)
+[75% Zoom](./Mods%20and%20Patches/Camera%20Zoom%20Patch) • [New Super Mario Bros. DS Style](https://gamebanana.com/mods/682310)
 
 </div>
