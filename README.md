@@ -40,7 +40,7 @@ ID: XXX-XXX-XXX
 ID: XXX-XXX-XXX
 
 **Made with...**  
-[125% Zoom](./Mods%20and%20Patches/Camera%20Zoom%20Patch) • [11 Custom NSMBU Themes](https://gamebanana.com/mods/536728)
+[125% Zoom](./Mods%20and%20Patches/Camera%20Zoom%20Patch) • [Desert Silhouette Theme](https://gamebanana.com/mods/550743)
 
 ---
 
